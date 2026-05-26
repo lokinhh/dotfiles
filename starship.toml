@@ -1,0 +1,58 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[   ](bg:#cba6f7 fg:#1e1e2e)\
+[$directory](bg:#cba6f7 fg:#1e1e2e)\
+[](fg:#cba6f7 bg:#a6e3a1)\
+[  ](bg:#a6e3a1 fg:#1e1e2e)\
+[$git_branch$git_status](bg:#a6e3a1 fg:#1e1e2e)\
+[](fg:#a6e3a1)\
+$cmd_duration\
+ $character """
+
+add_newline = true
+
+[directory]
+format = "[$path]($style)"
+style = "bg:#cba6f7 fg:#1e1e2e bold"
+truncation_length = 3
+truncation_symbol = "…/"
+truncate_to_repo = true
+read_only = " "
+read_only_style = "bg:#cba6f7 fg:#f38ba8"
+
+[git_branch]
+symbol = ""
+format = '[$branch ](bg:#a6e3a1 fg:#1e1e2e bold)'
+
+[git_status]
+format = '[$all_status$ahead_behind](bg:#a6e3a1 fg:#1e1e2e)'
+conflicted = "="
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+up_to_date = ""
+untracked = "?"
+stashed = "$"
+modified = "!"
+staged = "+"
+renamed = "»"
+deleted = "✘"
+
+[cmd_duration]
+min_time = 2000
+format = ' [ $duration](#fab387)'
+
+[character]
+success_symbol = "[](bold #a6e3a1)"
+error_symbol = "[](bold #f38ba8)"
+vimcmd_symbol = "[](bold #f9e2af)"
+
+[time]
+disabled = true
+
+[username]
+disabled = true
+
+[hostname]
+disabled = true
