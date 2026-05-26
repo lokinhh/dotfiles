@@ -1,20 +1,56 @@
-# macOS terminal setup (Loki Nguyen)
+<h1 align="center">macOS terminal setup</h1>
 
-A clean, fast, minimal terminal setup for macOS. Current stack:
+<p align="center">
+  <em>A clean, fast, single-line terminal setup for macOS — Ghostty + Starship + zsh, Catppuccin Mocha all the way down.</em>
+</p>
 
-- **Terminal**: [Ghostty](https://ghostty.org) (GPU, native macOS)
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
+  <img src="https://img.shields.io/badge/Ghostty-282A2E?style=for-the-badge&logo=apple-terminal&logoColor=white" alt="Ghostty">
+  <img src="https://img.shields.io/badge/Starship-DD0B78?style=for-the-badge&logo=starship&logoColor=white" alt="Starship">
+  <img src="https://img.shields.io/badge/zsh-1A1A1A?style=for-the-badge&logo=zsh&logoColor=white" alt="zsh">
+  <img src="https://img.shields.io/badge/Catppuccin-Mocha-CBA6F7?style=for-the-badge&labelColor=1E1E2E" alt="Catppuccin Mocha">
+  <img src="https://img.shields.io/badge/JetBrains_Mono-NF-FF318C?style=for-the-badge&logo=jetbrains&logoColor=white" alt="JetBrainsMono Nerd Font">
+</p>
+
+<p align="center">
+  <img src="./assets/after-starship.png" alt="Starship prompt with eza" width="780">
+</p>
+
+---
+
+## What's inside
+
+- **Terminal**: [Ghostty](https://ghostty.org) — GPU-accelerated, native macOS
 - **Shell**: zsh + [Oh My Zsh](https://ohmyz.sh)
-- **Prompt**: [Starship](https://starship.rs) — single-line pastel powerline themed with Catppuccin Mocha
+- **Prompt**: [Starship](https://starship.rs) — single-line pastel powerline, Catppuccin Mocha palette
 - **Font**: JetBrainsMono Nerd Font
 - **Theme**: Catppuccin Mocha (terminal + bat + starship all matching)
-- **CLI tools**: eza (replaces `ls`), bat (replaces `cat`), fzf, zoxide
-- **zsh plugins**: zsh-autosuggestions, zsh-syntax-highlighting
+- **CLI tools**: [eza](https://eza.rocks) (replaces `ls`), [bat](https://github.com/sharkdp/bat) (replaces `cat`), [fzf](https://github.com/junegunn/fzf), [zoxide](https://github.com/ajeetdsouza/zoxide)
+- **zsh plugins**: [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions), [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
 
-Prompt preview:
+Prompt at a glance:
 
 ```
  …/chatbot_legal  main ❯ ll
 ```
+
+### Before / after
+
+<table>
+  <tr>
+    <th width="50%">Before — Powerlevel10k</th>
+    <th width="50%">After — Starship (this setup)</th>
+  </tr>
+  <tr>
+    <td><img src="./assets/before-p10k.png" alt="Before: Powerlevel10k"></td>
+    <td><img src="./assets/after-starship.png" alt="After: Starship + eza"></td>
+  </tr>
+  <tr>
+    <td>Multi-segment prompt, dense, time module always visible. Heavy visual weight.</td>
+    <td>Two segments only — directory + git branch — plus a clean <code>❯</code> on the same line. Color-coded <code>eza ll</code> with icons and git status.</td>
+  </tr>
+</table>
 
 ---
 
