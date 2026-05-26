@@ -120,8 +120,8 @@ eval "$(starship init zsh)"
 
 # eza (modern ls replacement)
 alias ls='eza --icons --group-directories-first'
-alias ll='eza -lh --icons --git --group-directories-first --header'
-alias la='eza -la --icons --git --group-directories-first --header'
+alias ll='eza -lh --icons --git --group-directories-first --header --no-permissions'
+alias la='eza -la --icons --git --group-directories-first --header --no-permissions'
 alias lt='eza --tree --icons --git-ignore --level=2'
 
 # bat (cat with syntax highlight)
